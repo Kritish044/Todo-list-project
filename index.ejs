@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Application</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <h2><center>ToDo Lists</center></h2>
+    <form action="/add" method="post">
+        <input type="text" name="task" id="add-list" placeholder="Add a new task">
+        <input type="submit" value="Add Task">
+    </form>
+    <div class="list-container">
+
+    <ul>
+        <% tasks.forEach(task => {%>
+            <li><%= task %></li>
+        <%}); %>
+        <li></li>
+    </ul>
+
+    </div>
+
+
+</body>
+</html>
